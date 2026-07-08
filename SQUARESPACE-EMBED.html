@@ -1,0 +1,225 @@
+<!-- 
+  SQUARESPACE EMBED CODE FOR VERITAS DASHBOARD
+  
+  Instructions:
+  1. Copy everything between the START and END markers
+  2. In Squarespace: Pages → Add Page → Blank
+  3. Name it "Sample Dashboard" or "Our Work"
+  4. Click + Add Block → Code
+  5. Paste this code
+  6. Replace YOUR_GITHUB_USERNAME with your actual GitHub username
+  7. Click Apply
+  8. Publish page
+  
+  ========== START COPY HERE ========== -->
+
+<style>
+  /* Dashboard container styles */
+  .dashboard-container {
+    width: 100%;
+    height: 100vh;
+    min-height: 800px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: #f5f5f5;
+  }
+  
+  .dashboard-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+    overflow: auto;
+  }
+  
+  /* Mobile responsive */
+  @media (max-width: 768px) {
+    .dashboard-container {
+      min-height: 600px;
+      height: 90vh;
+    }
+  }
+  
+  /* Tablet responsive */
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .dashboard-container {
+      min-height: 700px;
+    }
+  }
+  
+  /* Loading indicator */
+  .dashboard-container::before {
+    content: "Loading dashboard...";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 1.2em;
+    z-index: -1;
+  }
+</style>
+
+<div class="dashboard-container">
+  <iframe 
+    src="https://YOUR_GITHUB_USERNAME.github.io/veritas-dashboard-demo/" 
+    class="dashboard-frame"
+    title="Interactive Economic Dashboard by Veritas Data Solutions"
+    loading="lazy"
+    allow="fullscreen"
+    sandbox="allow-scripts allow-same-origin allow-popups">
+  </iframe>
+</div>
+
+<!-- ========== END COPY HERE ========== -->
+
+
+<!-- 
+  ============================================
+  ALTERNATIVE: MID-PAGE EMBED (Section)
+  ============================================
+  
+  Use this version to embed the dashboard as a section 
+  within a page that has other content above/below.
+  
+  ========== START COPY HERE ========== -->
+
+<style>
+  .dashboard-section {
+    width: 100%;
+    max-width: 1400px;
+    height: 900px;
+    margin: 40px auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+  }
+  
+  .dashboard-section iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+  
+  @media (max-width: 768px) {
+    .dashboard-section {
+      height: 700px;
+      margin: 20px auto;
+      border-radius: 8px;
+    }
+  }
+</style>
+
+<div class="dashboard-section">
+  <iframe 
+    src="https://YOUR_GITHUB_USERNAME.github.io/veritas-dashboard-demo/" 
+    title="Economic Dashboard Demo"
+    loading="lazy"
+    sandbox="allow-scripts allow-same-origin allow-popups">
+  </iframe>
+</div>
+
+<!-- ========== END COPY HERE ========== -->
+
+
+<!-- 
+  ============================================
+  ALTERNATIVE: BUTTON LINK
+  ============================================
+  
+  Creates a styled button that opens dashboard in new tab
+  (Use when you don't want iframe embedding)
+  
+  ========== START COPY HERE ========== -->
+
+<div style="text-align: center; margin: 40px 0;">
+  <a href="https://YOUR_GITHUB_USERNAME.github.io/veritas-dashboard-demo/" 
+     target="_blank"
+     rel="noopener noreferrer"
+     style="display: inline-block; 
+            padding: 18px 40px; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 8px; 
+            font-weight: 600; 
+            font-size: 1.1em;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+            transition: transform 0.3s, box-shadow 0.3s;">
+    📊 View Interactive Dashboard →
+  </a>
+</div>
+
+<style>
+  a[href*="veritas-dashboard-demo"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5) !important;
+  }
+</style>
+
+<!-- ========== END COPY HERE ========== -->
+
+
+<!--
+  ============================================
+  PAGE SETTINGS RECOMMENDATIONS
+  ============================================
+  
+  For best viewing experience in Squarespace:
+  
+  1. Page Settings (gear icon):
+     - Header: Hidden (for full-screen dashboard)
+     - Footer: Hidden or Shown (your preference)
+     - Page Width: Full Width
+  
+  2. SEO Settings:
+     Title: "Sample Dashboard | Veritas Data Solutions"
+     Description: "Interactive U.S. economic dashboard showcasing 
+                  professional BI and data visualization capabilities. 
+                  Explore 8 key indicators with real-time filtering 
+                  and correlation analysis."
+  
+  3. Navigation:
+     Add to main menu as "Sample" or "Our Work"
+  
+  4. Testing:
+     - Test on desktop, tablet, and mobile
+     - Check all interactive filters work
+     - Verify charts load and respond to hovers
+     - Ensure smooth scrolling on mobile
+  
+  ============================================
+  TROUBLESHOOTING
+  ============================================
+  
+  ❌ Dashboard not loading?
+  → Check GitHub username is correct (no spaces)
+  → Verify GitHub Pages is enabled (Settings → Pages)
+  → Wait 2-3 minutes after first deployment
+  → Try adding trailing slash: /veritas-dashboard-demo/
+  
+  ❌ Blank white screen?
+  → Dashboard URL might be wrong
+  → Test the GitHub Pages URL directly in browser first
+  → Check browser console for errors (F12)
+  
+  ❌ Not responsive on mobile?
+  → Make sure you copied ALL the CSS including media queries
+  → Test in Squarespace preview mode
+  → Try the "mid-page embed" version instead
+  
+  ❌ Iframe blocked?
+  → Some Squarespace plans restrict iframes
+  → Use the "button link" alternative instead
+  → Or upgrade Squarespace plan
+  
+  ✅ All working? 
+  → Consider hiding page header/footer for cleaner look
+  → Add intro text above dashboard explaining features
+  → Share the link with prospects!
+  
+-->
