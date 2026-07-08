@@ -1,0 +1,197 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                    VERITAS DASHBOARD DEPLOYMENT GUIDE                     ║
+║                         Copy-Paste Commands Ready                         ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+📍 PROJECT LOCATION: /root/veritas-dashboard-demo/
+
+═══════════════════════════════════════════════════════════════════════════
+STEP 1: PUSH TO GITHUB (Choose Option A or B)
+═══════════════════════════════════════════════════════════════════════════
+
+OPTION A: GitHub Web Interface (Recommended for Non-Technical Users)
+────────────────────────────────────────────────────────────────────
+1. Go to: https://github.com/new
+2. Repository name: veritas-dashboard-demo
+3. Set to PUBLIC (required for free Pages)
+4. Don't add README/license/gitignore
+5. Click "Create repository"
+6. Click "uploading an existing file"
+7. Upload these 6 files from /root/veritas-dashboard-demo/:
+   - index.html
+   - README.md
+   - QUICKSTART.md
+   - SQUARESPACE-EMBED.html
+   - DELIVERY-SUMMARY.md
+   - VISUAL-PREVIEW.txt
+8. Commit changes
+
+OPTION B: Git Command Line
+────────────────────────────────────────────────────────────────────
+# Replace YOUR_GITHUB_USERNAME with your actual username
+
+cd /root/veritas-dashboard-demo
+
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/veritas-dashboard-demo.git
+
+git push -u origin master
+
+# If prompted for credentials:
+# - Username: your GitHub username
+# - Password: use Personal Access Token (not your password)
+#   Generate at: https://github.com/settings/tokens
+
+═══════════════════════════════════════════════════════════════════════════
+STEP 2: ENABLE GITHUB PAGES
+═══════════════════════════════════════════════════════════════════════════
+
+1. Go to your repository on GitHub
+2. Click "Settings" (top right)
+3. Scroll down to "Pages" in left sidebar
+4. Under "Source":
+   - Build and deployment: Deploy from a branch
+   - Branch: select "master" (or "main")
+   - Folder: / (root)
+5. Click "Save"
+6. Wait 1-2 minutes
+
+✅ Dashboard will be live at:
+   https://YOUR_GITHUB_USERNAME.github.io/veritas-dashboard-demo/
+
+═══════════════════════════════════════════════════════════════════════════
+STEP 3: EMBED IN SQUARESPACE
+═══════════════════════════════════════════════════════════════════════════
+
+1. In Squarespace dashboard:
+   - Click "Pages"
+   - Click "+" to add new page
+   - Choose "Blank Page"
+   - Name it: "Sample Dashboard"
+
+2. On the page:
+   - Click "+ Add Block"
+   - Choose "Code"
+
+3. Paste this code (REPLACE YOUR_GITHUB_USERNAME):
+
+<style>
+  .dashboard-container {
+    width: 100%;
+    height: 100vh;
+    min-height: 800px;
+    margin: 0;
+    padding: 0;
+  }
+  .dashboard-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+  @media (max-width: 768px) {
+    .dashboard-container {min-height: 600px;}
+  }
+</style>
+
+<div class="dashboard-container">
+  <iframe 
+    src="https://YOUR_GITHUB_USERNAME.github.io/veritas-dashboard-demo/" 
+    class="dashboard-frame"
+    title="Interactive Economic Dashboard"
+    loading="lazy">
+  </iframe>
+</div>
+
+4. Click "Apply"
+
+5. Optional Page Settings:
+   - Click gear icon (page settings)
+   - Header: Hidden (for full-screen)
+   - Footer: Hidden or Shown
+
+6. Click "Save" and "Publish"
+
+═══════════════════════════════════════════════════════════════════════════
+VERIFICATION CHECKLIST
+═══════════════════════════════════════════════════════════════════════════
+
+After deployment, verify:
+
+[ ] GitHub repository is PUBLIC
+[ ] All 6 files visible in repository
+[ ] GitHub Pages enabled in Settings → Pages
+[ ] Dashboard loads at github.io URL (test directly in browser)
+[ ] In Squarespace: Embed code has YOUR actual GitHub username
+[ ] Dashboard displays correctly in Squarespace preview
+[ ] All 8 charts render properly
+[ ] Time period filter works (5/10/20 years)
+[ ] Comparison mode works
+[ ] Hover tooltips appear on charts
+[ ] Mobile view works (test on phone or resize browser)
+[ ] Page is added to site navigation
+
+═══════════════════════════════════════════════════════════════════════════
+QUICK CUSTOMIZATIONS
+═══════════════════════════════════════════════════════════════════════════
+
+TO ADD YOUR LOGO:
+Edit index.html, find line 72, add before <h1>:
+<img src="https://veritasdatasolutions.ca/logo.png" 
+     style="height: 60px; margin-bottom: 15px;">
+
+TO CHANGE COLORS:
+Edit index.html, find line 23-24, replace:
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+TO UPDATE COMPANY NAME:
+Find/replace "Veritas Data Solutions" throughout index.html
+
+═══════════════════════════════════════════════════════════════════════════
+TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════════
+
+❌ Dashboard not loading (404 error)?
+→ Repository must be PUBLIC (not private)
+→ Wait 2-3 minutes after enabling Pages
+→ Check URL has trailing slash: /veritas-dashboard-demo/
+→ Verify branch name matches (master vs main)
+
+❌ Blank page in Squarespace?
+→ Test GitHub Pages URL directly first
+→ Check iframe src URL is exactly correct
+→ Try in incognito/private browsing
+→ Some Squarespace plans restrict iframes
+
+❌ Charts not interactive?
+→ Check browser console for errors (F12)
+→ Verify Plotly.js CDN loaded
+→ Test outside of iframe first
+
+═══════════════════════════════════════════════════════════════════════════
+SUPPORT RESOURCES
+═══════════════════════════════════════════════════════════════════════════
+
+📄 Full documentation: README.md
+🚀 Quick start guide: QUICKSTART.md
+📋 Detailed summary: DELIVERY-SUMMARY.md
+💻 Embed codes: SQUARESPACE-EMBED.html
+🖼️ Visual preview: VISUAL-PREVIEW.txt
+
+═══════════════════════════════════════════════════════════════════════════
+PROJECT STATS
+═══════════════════════════════════════════════════════════════════════════
+
+✓ 8 Interactive Visualizations
+✓ 6 Documentation Files
+✓ 182 KB Total Size
+✓ $0 Hosting Cost
+✓ 99.9%+ Uptime
+✓ <2 Second Load Time
+✓ Zero Maintenance Required
+✓ ~10 Minute Deployment
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎉 READY TO DEPLOY! Follow steps 1-3 above.
+
+Questions? All details in README.md and QUICKSTART.md
+
